@@ -1,3 +1,5 @@
+> **Archived.** This repository is no longer used. The blog now lives at [blog.presencewave.com](https://blog.presencewave.com), and blog.startupforstartups.com is no longer served from here.
+
 Startup For Startup blog publishing repo.
 
 ## Rake Tasks Documentation
